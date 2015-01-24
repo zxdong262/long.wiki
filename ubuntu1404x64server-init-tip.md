@@ -128,9 +128,9 @@ sudo bash set-source.sh
 ### 更改ip设定
 sudo vim /etc/network/interfaces
 
-#按下 “i” 进入编辑模式
-#按下 “ESC” 退出编辑模式
-#按下 “:wq" 保存退出
+按下 “i” 进入编辑模式
+按下 “ESC” 退出编辑模式
+按下 “:wq" 保存退出
 
 改为以下内容
 ```text

@@ -34,3 +34,9 @@ npm install pm2 -g
 npm install node-inspector -g
 npm install grunt-cli -g
 ```
+
+### 80权限赋予
+```bash
+sudo apt-get install libcap2-bin
+sudo setcap cap_net_bind_service=+ep /home/your-user-name/.nvm/v0.11.15/bin/node
+```

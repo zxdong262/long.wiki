@@ -30,9 +30,3 @@ npm install gulp -g
 npm install node-inspector -g
 npm install grunt-cli -g
 ```
-
-### 80权限赋予(root用户)
-```bash
-yum install libcap
-setcap cap_net_bind_service=+ep /home/你的用户名/.nvm/versions/node/v0.12.2/bin/node
-```
